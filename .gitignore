@@ -1,0 +1,43 @@
+# Build output
+build/
+cmake-build-*/
+out/
+
+# IDE files
+.vs/
+.vscode/
+*.sln
+*.vcxproj*
+.idea/
+*.user
+
+# Compiled objects
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Database files
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependency cache
+_deps/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Configuration files
+config.json
+*.env
